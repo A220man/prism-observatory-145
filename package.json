@@ -1,0 +1,27 @@
+{
+  "name": "prism-observatory-145",
+  "version": "0.1.0",
+  "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "vite": "*",
+    "vitest": "*",
+    "react": "*",
+    "react-dom": "*",
+    "eslint": "*"
+  },
+  "dependencies": {
+    "fastify": "*",
+    "zod": "*"
+  }
+}
